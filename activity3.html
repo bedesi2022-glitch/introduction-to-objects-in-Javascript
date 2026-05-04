@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Activity3</title>
+    </head>
+    <body>
+        <p>Finding the largest number with argument objects</p>
+        <p id="result"></p>
+        <script>
+            function findMax () {
+                var max = 0;
+                for (i = 0; i <arguments.length; i++)
+                if ( arguments[i] > max) {
+                    max = arguments[i];
+                }
+                return max;
+
+            }
+            document.getElementById("result").innerHTML = findMax( 3,987,8,4,5,6,2,10,99,5,6,134,498,8756 );
+        </script>
+    </body>
+</html>
